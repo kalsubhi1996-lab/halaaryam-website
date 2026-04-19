@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>جمهورية كازاخستان - الرئيسية</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <style>
+        /* شريط العناوين الرئيسي - حجم متوسط، مُنسق وملون */
+        .main-nav {
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 50%, #7df9b9 100%);
+            padding: 12px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px; /* حجم متوسط */
+            font-weight: 600;
+            direction: rtl; /* لضمان المحاذاة الصحيحة للنص العربي */
+            position: fixed; /* جعل الشريط ثابتًا */
+            top: 14px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 999;
+        }
+        body { padding-top: 84px; /* مسافة تفادي التداخل مع الشريط الثابت */ }
+        .main-nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: all 0.18s ease;
+            background: rgba(255,255,255,0.06);
+        }
+        .main-nav a:hover {
+            background: rgba(255,255,255,0.18);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+        }
+        .main-nav a.active {
+            background: rgba(255,255,255,0.28);
+            color: #08363d;
+        }
+        /* استجابة للشاشات الصغيرة */
+        @media (max-width: 640px) {
+            .main-nav {
+                font-size: 16px;
+                gap: 8px;
+                padding: 10px;
+                flex-wrap: wrap;
+                left: 0;
+                right: 0;
+                transform: none;
+                border-radius: 0;
+            }
+            body { padding-top: 72px; }
+            .main-nav a {
+                padding: 6px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="provinces.html">المقاطعات</a>
+            <a href="tourism.html">المناطق السياحية</a>
+            <a href="heritage.html">التراث</a>
+            <a href="hotels.html">الفنادق والمنتجعات</a>
+        </nav>
+    </header>
+
+    <div style="text-align: center;">
+        <h1>جمهورية كازاخستان</h1>
+        <hr>
+
+        <h2>نبذة عن الدولة</h2>
+        <p>
+            كازاخستان هي أكبر دولة غير ساحلية في العالم، وتعتبر جسراً بين أوروبا وآسيا. تتميز بتاريخها الغني الذي يعود إلى زمن طريق الحرير، وبطبيعتها الخلابة التي تتنوع بين السهول الشاسعة والجبال الشاهقة (مثل جبال تيان شان). العاصمة الحالية هي أستانا (المعروفة سابقًا باسم نور سلطان)، وألماتي هي أكبر مدنها ومركزها الثقافي والتجاري. تُعرف الدولة بتنوعها الثقافي ومواردها الطبيعية الهائلة.
+        </p>
+
+        <h2>معرض صور</h2>
+        <div class="gallery" style="text-align: center;">
+            <a href="#">
+                <img src="images/nature_kaz.jpg" alt="طبيعة كازاخستان" width="280">
+            </a>
+            <a href="#">
+               <video src="images/khazkztan.mp4" alt="فيديو" width="400" height="400" controls></video>
+            </a>
+            <a href="#">
+               <img src="images/almaty_city.jpg" alt="عمارة ألماتي الحديثة" width="280">
+            </a>
+            </a>
+        </div>
+    </div>
+
+     <main class="container">
+        <div style="text-align:center;">
+        <h1>مرحباً بكم في كازاخستان</h1>
+        <p>يمكنك استخدام شريط العناوين أعلاه للتنقل بين صفحات الموقع.</p>
+        </div>
+    </main>
+
+</body>
+</html>
